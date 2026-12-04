@@ -1,16 +1,61 @@
-## Hi there 👋
+Hi, I’m Ezinne  Nkemakolam 👋
 
-<!--
-**Nkemakolam1/Nkemakolam1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Customer Support Professional | Billing Support | CRM Operations | Client Experience
 
-Here are some ideas to get you started:
+I’m a customer-focused professional with 4+ years of experience in customer support, client engagement, CRM management and administrative operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy helping customers resolve issues, simplifying complex information, maintaining accurate records and ensuring positive customer experiences.
+
+I bring a 85% success rate across appointment booking, client follow-ups and customer satisfaction initiatives, with experience managing 50+ client interactions weekly.
+
+💼 Professional Skills
+
+• Customer Support & Client Relationship Management
+• Email Support & Customer Enquiry Resolution
+• Billing Enquiry & Invoice Query Support
+• Payment Issue Documentation & Escalation
+• Customer Issue Investigation & Triage
+• CRM Management & Data Accuracy
+• Case Documentation & Recordkeeping
+• Customer Retention & Follow-ups
+• Cross-functional Communication
+• Remote Team Collaboration
+
+🛠️ Tools & Technologies
+
+• Salesforce CRM
+• Zendesk
+• Google Workspace
+• Microsoft Office
+• Gmail
+• Zoom
+• WhatsApp Business
+• CRM & Ticketing Systems
+
+📊 Experience Highlights
+
+• 4+ years of customer support and client engagement experience.
+• 70% success rate across booking, follow-ups and customer satisfaction initiatives.
+• Managed 50+ client interactions weekly.
+• Improved CRM data-entry accuracy by 25%.
+• Trained 2 team members on CRM usage and support procedures.
+
+🎯 Professional Interests
+
+I’m particularly interested in:
+
+• Billing Support Operations
+• Customer Success
+• Technical Customer Support
+• SaaS Customer Experience
+• Remote Customer Operations
+
+I’m continuously developing my knowledge of technical support workflows, billing operations and customer issue resolution.
+
+📫 Let’s Connect
+
+• Email: ZeeCynthiaN@gmail.com
+• LinkedIn: https://linkedin.com/in/ezinne-cyril-716b4539b
+• GitHub: https://github.com/Nkemakolam1
+
+I’m always open to connecting with recruiters, professionals and teams building excellent customer experiences.
