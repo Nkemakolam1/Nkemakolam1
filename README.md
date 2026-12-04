@@ -1,4 +1,4 @@
-Hi, I’m Ezinne  Nkemakolam 👋
+ Hi, I’m Ezinne  Nkemakolam 👋
 
 Customer Support Professional | Billing Support | CRM Operations | Client Experience
 
@@ -52,6 +52,16 @@ I’m particularly interested in:
 
 I’m continuously developing my knowledge of technical support workflows, billing operations and customer issue resolution.
 
+Billing Support & CRM Operations
+
+* Customer billing enquiry management
+* Payment issue tracking and documentation
+* Invoice discrepancy investigation
+* Customer account record management
+* Salesforce CRM
+* Zendesk ticket management
+* Issue escalation and follow-up
+* Customer communication and resolution support
 📫 Let’s Connect
 
 • Email: ZeeCynthiaN@gmail.com
